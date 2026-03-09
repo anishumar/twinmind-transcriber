@@ -1,0 +1,739 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C22AB74A2F5C156100743E60 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C22AB7492F5C156000743E60 /* WidgetKit.framework */; };
+		C22AB74C2F5C156100743E60 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C22AB74B2F5C156100743E60 /* SwiftUI.framework */; };
+		C22AB75D2F5C156400743E60 /* TwinMindLiveActivityExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C22AB7472F5C156000743E60 /* TwinMindLiveActivityExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		C22AB76C2F5C180A00743E60 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C22AB7492F5C156000743E60 /* WidgetKit.framework */; };
+		C22AB76D2F5C180A00743E60 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C22AB74B2F5C156100743E60 /* SwiftUI.framework */; };
+		C22AB7782F5C180D00743E60 /* TwinMindWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C22AB76B2F5C180A00743E60 /* TwinMindWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C22AB75B2F5C156400743E60 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C22AB6312F5C09C600743E60 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C22AB7462F5C156000743E60;
+			remoteInfo = TwinMindLiveActivityExtension;
+		};
+		C22AB7762F5C180D00743E60 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C22AB6312F5C09C600743E60 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C22AB76A2F5C180A00743E60;
+			remoteInfo = TwinMindWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C22AB7622F5C156400743E60 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				C22AB7782F5C180D00743E60 /* TwinMindWidgetExtension.appex in Embed Foundation Extensions */,
+				C22AB75D2F5C156400743E60 /* TwinMindLiveActivityExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		C22AB6392F5C09C600743E60 /* twinmind.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = twinmind.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C22AB7472F5C156000743E60 /* TwinMindLiveActivityExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = TwinMindLiveActivityExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		C22AB7492F5C156000743E60 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		C22AB74B2F5C156100743E60 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		C22AB76B2F5C180A00743E60 /* TwinMindWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = TwinMindWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		C22AB75E2F5C156400743E60 /* Exceptions for "TwinMindLiveActivity" folder in "TwinMindLiveActivityExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = C22AB7462F5C156000743E60 /* TwinMindLiveActivityExtension */;
+		};
+		C22AB77C2F5C180D00743E60 /* Exceptions for "TwinMindWidget" folder in "TwinMindWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = C22AB76A2F5C180A00743E60 /* TwinMindWidgetExtension */;
+		};
+		C22AB7802F5C1BAC00743E60 /* Exceptions for "twinmind" folder in "twinmind" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = C22AB6382F5C09C600743E60 /* twinmind */;
+		};
+		C22AB7822F5C1D7900743E60 /* Exceptions for "twinmind" folder in "TwinMindWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Intents/IntentBridge.swift,
+				Intents/StartRecordingIntent.swift,
+				Intents/StopRecordingIntent.swift,
+				Models/Enums.swift,
+				Utilities/DateFormatters.swift,
+				Utilities/ErrorTypes.swift,
+				Utilities/WidgetSharedStore.swift,
+			);
+			target = C22AB76A2F5C180A00743E60 /* TwinMindWidgetExtension */;
+		};
+		C22AB7872F5C1E1A00743E60 /* Exceptions for "twinmind" folder in "TwinMindLiveActivityExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Models/Enums.swift,
+				Utilities/DateFormatters.swift,
+			);
+			target = C22AB7462F5C156000743E60 /* TwinMindLiveActivityExtension */;
+		};
+		C22AB78E2F5C294D00743E60 /* Exceptions for "TwinMindLiveActivity" folder in "twinmind" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				RecordingAttributes.swift,
+				RecordingLiveActivityView.swift,
+			);
+			target = C22AB6382F5C09C600743E60 /* twinmind */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		C22AB63B2F5C09C600743E60 /* twinmind */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				C22AB7802F5C1BAC00743E60 /* Exceptions for "twinmind" folder in "twinmind" target */,
+				C22AB7872F5C1E1A00743E60 /* Exceptions for "twinmind" folder in "TwinMindLiveActivityExtension" target */,
+				C22AB7822F5C1D7900743E60 /* Exceptions for "twinmind" folder in "TwinMindWidgetExtension" target */,
+			);
+			path = twinmind;
+			sourceTree = "<group>";
+		};
+		C22AB74D2F5C156100743E60 /* TwinMindLiveActivity */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				C22AB78E2F5C294D00743E60 /* Exceptions for "TwinMindLiveActivity" folder in "twinmind" target */,
+				C22AB75E2F5C156400743E60 /* Exceptions for "TwinMindLiveActivity" folder in "TwinMindLiveActivityExtension" target */,
+			);
+			path = TwinMindLiveActivity;
+			sourceTree = "<group>";
+		};
+		C22AB76E2F5C180A00743E60 /* TwinMindWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				C22AB77C2F5C180D00743E60 /* Exceptions for "TwinMindWidget" folder in "TwinMindWidgetExtension" target */,
+			);
+			path = TwinMindWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C22AB6362F5C09C600743E60 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C22AB7442F5C156000743E60 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C22AB74C2F5C156100743E60 /* SwiftUI.framework in Frameworks */,
+				C22AB74A2F5C156100743E60 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C22AB7682F5C180A00743E60 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C22AB76D2F5C180A00743E60 /* SwiftUI.framework in Frameworks */,
+				C22AB76C2F5C180A00743E60 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C22AB6302F5C09C500743E60 = {
+			isa = PBXGroup;
+			children = (
+				C22AB63B2F5C09C600743E60 /* twinmind */,
+				C22AB74D2F5C156100743E60 /* TwinMindLiveActivity */,
+				C22AB76E2F5C180A00743E60 /* TwinMindWidget */,
+				C22AB7482F5C156000743E60 /* Frameworks */,
+				C22AB63A2F5C09C600743E60 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C22AB63A2F5C09C600743E60 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C22AB6392F5C09C600743E60 /* twinmind.app */,
+				C22AB7472F5C156000743E60 /* TwinMindLiveActivityExtension.appex */,
+				C22AB76B2F5C180A00743E60 /* TwinMindWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C22AB7482F5C156000743E60 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C22AB7492F5C156000743E60 /* WidgetKit.framework */,
+				C22AB74B2F5C156100743E60 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C22AB6382F5C09C600743E60 /* twinmind */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C22AB6442F5C09C800743E60 /* Build configuration list for PBXNativeTarget "twinmind" */;
+			buildPhases = (
+				C22AB6352F5C09C600743E60 /* Sources */,
+				C22AB6362F5C09C600743E60 /* Frameworks */,
+				C22AB6372F5C09C600743E60 /* Resources */,
+				C22AB7622F5C156400743E60 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C22AB75C2F5C156400743E60 /* PBXTargetDependency */,
+				C22AB7772F5C180D00743E60 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C22AB63B2F5C09C600743E60 /* twinmind */,
+			);
+			name = twinmind;
+			packageProductDependencies = (
+			);
+			productName = twinmind;
+			productReference = C22AB6392F5C09C600743E60 /* twinmind.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C22AB7462F5C156000743E60 /* TwinMindLiveActivityExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C22AB75F2F5C156400743E60 /* Build configuration list for PBXNativeTarget "TwinMindLiveActivityExtension" */;
+			buildPhases = (
+				C22AB7432F5C156000743E60 /* Sources */,
+				C22AB7442F5C156000743E60 /* Frameworks */,
+				C22AB7452F5C156000743E60 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				C22AB74D2F5C156100743E60 /* TwinMindLiveActivity */,
+			);
+			name = TwinMindLiveActivityExtension;
+			packageProductDependencies = (
+			);
+			productName = TwinMindLiveActivityExtension;
+			productReference = C22AB7472F5C156000743E60 /* TwinMindLiveActivityExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		C22AB76A2F5C180A00743E60 /* TwinMindWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C22AB7792F5C180D00743E60 /* Build configuration list for PBXNativeTarget "TwinMindWidgetExtension" */;
+			buildPhases = (
+				C22AB7672F5C180A00743E60 /* Sources */,
+				C22AB7682F5C180A00743E60 /* Frameworks */,
+				C22AB7692F5C180A00743E60 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				C22AB76E2F5C180A00743E60 /* TwinMindWidget */,
+			);
+			name = TwinMindWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = TwinMindWidgetExtension;
+			productReference = C22AB76B2F5C180A00743E60 /* TwinMindWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C22AB6312F5C09C600743E60 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					C22AB6382F5C09C600743E60 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					C22AB7462F5C156000743E60 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					C22AB76A2F5C180A00743E60 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = C22AB6342F5C09C600743E60 /* Build configuration list for PBXProject "twinmind" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C22AB6302F5C09C500743E60;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C22AB63A2F5C09C600743E60 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C22AB6382F5C09C600743E60 /* twinmind */,
+				C22AB7462F5C156000743E60 /* TwinMindLiveActivityExtension */,
+				C22AB76A2F5C180A00743E60 /* TwinMindWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C22AB6372F5C09C600743E60 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C22AB7452F5C156000743E60 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C22AB7692F5C180A00743E60 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C22AB6352F5C09C600743E60 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C22AB7432F5C156000743E60 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C22AB7672F5C180A00743E60 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C22AB75C2F5C156400743E60 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C22AB7462F5C156000743E60 /* TwinMindLiveActivityExtension */;
+			targetProxy = C22AB75B2F5C156400743E60 /* PBXContainerItemProxy */;
+		};
+		C22AB7772F5C180D00743E60 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C22AB76A2F5C180A00743E60 /* TwinMindWidgetExtension */;
+			targetProxy = C22AB7762F5C180D00743E60 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		C22AB6422F5C09C800743E60 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 73B8W4ZN6V;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C22AB6432F5C09C800743E60 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 73B8W4ZN6V;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C22AB6452F5C09C800743E60 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = twinmind/twinmind.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 73B8W4ZN6V;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = twinmind/Info.plist;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "TwinMind records audio to transcribe your conversations and meetings.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "TwinMind uses on-device speech recognition as a fallback transcription engine.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIBackgroundModes = audio;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishumar.twinmind.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C22AB6462F5C09C800743E60 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = twinmind/twinmind.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 73B8W4ZN6V;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = twinmind/Info.plist;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "TwinMind records audio to transcribe your conversations and meetings.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "TwinMind uses on-device speech recognition as a fallback transcription engine.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIBackgroundModes = audio;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishumar.twinmind.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C22AB7602F5C156400743E60 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 73B8W4ZN6V;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TwinMindLiveActivity/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TwinMindLiveActivity;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishumar.twinmind.app.TwinMindLiveActivity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C22AB7612F5C156400743E60 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 73B8W4ZN6V;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TwinMindLiveActivity/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TwinMindLiveActivity;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishumar.twinmind.app.TwinMindLiveActivity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C22AB77A2F5C180D00743E60 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = TwinMindWidget/TwinMindWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 73B8W4ZN6V;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TwinMindWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TwinMindWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishumar.twinmind.app.TwinMindWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG WIDGET_EXTENSION";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C22AB77B2F5C180D00743E60 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = TwinMindWidget/TwinMindWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 73B8W4ZN6V;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TwinMindWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TwinMindWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishumar.twinmind.app.TwinMindWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = WIDGET_EXTENSION;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C22AB6342F5C09C600743E60 /* Build configuration list for PBXProject "twinmind" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C22AB6422F5C09C800743E60 /* Debug */,
+				C22AB6432F5C09C800743E60 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C22AB6442F5C09C800743E60 /* Build configuration list for PBXNativeTarget "twinmind" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C22AB6452F5C09C800743E60 /* Debug */,
+				C22AB6462F5C09C800743E60 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C22AB75F2F5C156400743E60 /* Build configuration list for PBXNativeTarget "TwinMindLiveActivityExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C22AB7602F5C156400743E60 /* Debug */,
+				C22AB7612F5C156400743E60 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C22AB7792F5C180D00743E60 /* Build configuration list for PBXNativeTarget "TwinMindWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C22AB77A2F5C180D00743E60 /* Debug */,
+				C22AB77B2F5C180D00743E60 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C22AB6312F5C09C600743E60 /* Project object */;
+}
